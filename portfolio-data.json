@@ -1,0 +1,194 @@
+{
+  "templateId": "cards",
+  "personalInfo": {
+    "name": "susmitha-Gopimurugan",
+    "title": "MERN STACK ",
+    "email": "sowmiya120103@gmail.com",
+    "phone": "+919092850800",
+    "location": "Technology, Dindigul",
+    "website": "http://www.w3.org",
+    "linkedin": "https://linkedin.com/in/g-susmitha",
+    "github": "https://github.com/susmitha-Gopimurugan",
+    "avatar": "https://avatars.githubusercontent.com/u/167347335?v=4"
+  },
+  "bio": "susmitha-Gopimurugan is a highly motivated and results-driven MERN STACK  with a passion for crafting robust, scalable, and user-centric software solutions. Specializing in JavaScript, TypeScript, Python, C#, C and Go, susmitha-Gopimurugan brings a meticulous approach to every stage of development — from architecture and implementation to testing and deployment.\n\nThey thrive in fast-paced, collaborative environments where innovation meets precision.  Based in Technology, Dindigul, susmitha-Gopimurugan is deeply committed to writing clean, maintainable code and staying at the forefront of emerging technologies and industry best practices.\n\nSeeking opportunities to contribute meaningful work to forward-thinking organizations, susmitha-Gopimurugan brings not just technical expertise, but a growth mindset, strong communication skills, and an unwavering commitment to excellence in everything they build.",
+  "skills": [
+    {
+      "name": "JavaScript",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "TypeScript",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "Python",
+      "level": 75,
+      "category": "Backend"
+    },
+    {
+      "name": "Go",
+      "level": 75,
+      "category": "Backend"
+    },
+    {
+      "name": "HTML",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "CSS",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "React",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "Bootstrap",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "Tailwind",
+      "level": 45,
+      "category": "Frontend"
+    },
+    {
+      "name": "Tailwind CSS",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "Redux",
+      "level": 75,
+      "category": "Frontend"
+    },
+    {
+      "name": "GitHub",
+      "level": 35,
+      "category": "Tools"
+    },
+    {
+      "name": "MongoDB",
+      "level": 90,
+      "category": "Frontend"
+    }
+  ],
+  "projects": [
+    {
+      "title": "/E (PROJECTS)",
+      "description": "/Type /StructElem",
+      "techStack": [
+        "R"
+      ],
+      "githubUrl": "",
+      "liveUrl": "",
+      "featured": false
+    },
+    {
+      "title": "hotel",
+      "description": "",
+      "techStack": [
+        "JavaScript"
+      ],
+      "githubUrl": "https://github.com/susmitha-Gopimurugan/hotel",
+      "liveUrl": "",
+      "featured": false
+    },
+    {
+      "title": "Srinila",
+      "description": "",
+      "techStack": [
+        "JavaScript"
+      ],
+      "githubUrl": "https://github.com/susmitha-Gopimurugan/Srinila",
+      "liveUrl": "",
+      "featured": false
+    },
+    {
+      "title": "portfolio",
+      "description": "",
+      "techStack": [
+        "HTML"
+      ],
+      "githubUrl": "https://github.com/susmitha-Gopimurugan/portfolio",
+      "liveUrl": "",
+      "featured": false
+    },
+    {
+      "title": "Breast-cancer-detection",
+      "description": "",
+      "techStack": [
+        "Python"
+      ],
+      "githubUrl": "https://github.com/susmitha-Gopimurugan/Breast-cancer-detection",
+      "liveUrl": "",
+      "featured": false
+    },
+    {
+      "title": "xyzon_clone",
+      "description": "",
+      "techStack": [
+        "JavaScript"
+      ],
+      "githubUrl": "https://github.com/susmitha-Gopimurugan/xyzon_clone",
+      "liveUrl": "",
+      "featured": false
+    }
+  ],
+  "experience": [
+    {
+      "company": "App innovation",
+      "role": "Intern",
+      "startDate": "may 2023",
+      "endDate": "may 2024",
+      "current": false,
+      "description": "susmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugan"
+    },
+    {
+      "company": "app innovation ",
+      "role": "Software engineer",
+      "startDate": "may 2025",
+      "endDate": "",
+      "current": true,
+      "description": "susmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugansusmitha-Gopimurugan"
+    }
+  ],
+  "education": [
+    {
+      "institution": "SSM nstitute of engineering and teachnology",
+      "degree": "BE",
+      "field": "CSE",
+      "startYear": "2024",
+      "endYear": "2025",
+      "gpa": "9.5"
+    },
+    {
+      "institution": "SSM",
+      "degree": "ME",
+      "field": "CSE",
+      "startYear": "2025",
+      "endYear": "2026",
+      "gpa": "9.0"
+    }
+  ],
+  "certifications": [],
+  "socialLinks": {
+    "twitter": "",
+    "instagram": "",
+    "youtube": "",
+    "medium": ""
+  },
+  "theme": {
+    "primaryColor": "#6366f1",
+    "accentColor": "#ec4899",
+    "font": "Syne",
+    "darkMode": true
+  },
+  "score": null
+}
